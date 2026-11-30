@@ -38,6 +38,9 @@ Agricultural and development economics; commodity markets; rural labor and house
 **Short-Term Consultant — World Bank**  
 *2024*
 
+**Research Consultant — Bangladesh Institute of Development Studies**  
+*2022-2026*
+
 **Research Analyst — International Food Policy Research Institute**  
 *2017–2021*
 
