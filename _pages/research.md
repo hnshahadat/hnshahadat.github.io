@@ -12,11 +12,11 @@ children:
 
 ## Job Market Paper
 
-### Commodity Prices, Shadow Wages, and Household Labor Allocation under Imperfect Labor Markets [(Read the paper)](https://hnshahadat.github.io/files/Poultry_Labor_BD.pdf)
+### Commodity Prices, Shadow Wages, and Household Labor Allocation under Imperfect Markets [(Read the paper)](https://hnshahadat.github.io/files/Poultry_Labor_BD.pdf)
 
-> How do commodity prices affect household labor allocation when labor markets are imperfect? Using three waves of the Bangladesh Integrated Household Survey, this paper combines a non-separable agricultural household framework with household fixed effects and an instrumental variables approach to examine how local poultry prices influence labor allocation through gender-specific shadow wages and household shadow income.
+> How do commodity prices affect household labor allocation when labor markets are imperfect? Using three waves of the Bangladesh Integrated Household Survey, this paper combines a nonseparable agricultural household framework with household fixed-effects production-function estimation and instrumental variables estimated using limited-information maximum likelihood (IV-LIML) to examine how local poultry prices influence gender-specific shadow wages, shadow income, and household labor allocation.
 
-> The findings show that higher shadow wages increase women's participation and working hours in poultry production without significantly changing their overall labor supply. Men's labor allocation shows no significant response. These results highlight how poultry market opportunities reshape women's labor allocation within rural households.
+> The results suggest that higher female shadow wages are associated with greater participation and working hours in household poultry production, although the estimates weaken with more restrictive geographic fixed effects. Effects on women's overall labor supply are not statistically distinguishable from zero, while estimated responses among men are generally limited. These findings highlight the potential role of agricultural market incentives in shaping gendered labor allocation under imperfect labor markets.
 
 **Keywords:** Agricultural household models · Commodity prices · Shadow wages · Labor allocation · Gender · Bangladesh
 

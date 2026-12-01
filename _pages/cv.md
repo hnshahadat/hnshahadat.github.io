@@ -26,7 +26,8 @@ University of Illinois Urbana-Champaign, expected December 2026
 ## Research Interests
 ---
 
-Development and agricultural economics; gender and labor economics; commodity markets and household welfare; applied microeconometrics and causal inference.
+Development and agricultural economics; gender and labor economics; 
+commodity markets and household welfare; applied microeconometrics and causal inference.
 
 ## Research and Professional Experience
 ---
