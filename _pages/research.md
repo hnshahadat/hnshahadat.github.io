@@ -24,7 +24,7 @@ children:
 
 ## Dissertation Research
 
-### Household-Specific Shocks During an Economy-Wide Crisis: Welfare and Coping Responses in Bangladesh
+### When Shocks Compound: Illness, Job Loss, and Rural Household Adjustment during COVID-19 in Bangladesh [(Read the paper)](https://hnshahadat.github.io/files/COVID_Welfare_BD.pdf)
 
 > How do households cope with illness and job loss when an economy-wide crisis simultaneously constrains labor markets and informal insurance? Using a two-wave panel of rural Bangladeshi households and a doubly robust difference-in-differences estimator, this paper estimates the additional effects of household-specific shocks within the broader COVID-19 disruption.
 

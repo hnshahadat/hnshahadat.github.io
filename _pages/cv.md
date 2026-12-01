@@ -18,16 +18,15 @@ redirect_from:
 ---
 
 **Ph.D.(c) in Agricultural and Applied Economics**  
-University of Illinois Urbana-Champaign, expected Fall 2026  
-Specializations: Agricultural Commodity Markets and International Development Economics
+University of Illinois Urbana-Champaign, expected December 2026  
 
-**M.S.S. in Economics**, University of Dhaka, 2015  
-**B.S.S. in Economics**, University of Dhaka, 2014
+**M.S.S. in Economics**, University of Dhaka, December 2015  
+**B.S.S. in Economics**, University of Dhaka, December 2014
 
 ## Research Interests
 ---
 
-Agricultural and development economics; commodity markets; rural labor and household welfare; applied econometrics and causal inference.
+Development and agricultural economics; gender and labor economics; commodity markets and household welfare; applied microeconometrics and causal inference.
 
 ## Research and Professional Experience
 ---
